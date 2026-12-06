@@ -133,8 +133,7 @@ Veriler kullanılan tarayıcıya özeldir.
 
 ## 🌐 Canlı Demo
 
-Netlify yayınlama işlemi tamamlandığında
-canlı proje bağlantısı burada paylaşılacaktır.
+[CareerPath - Canlı Uygulama](https://careerpath-stellforge.netlify.app)
 
 ## 👨‍💻 Geliştirici
 
